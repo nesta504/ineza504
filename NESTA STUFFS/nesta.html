@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Visit Rwanda</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            line-height: 1.6;
+            color: #333;
+        }
+        header {
+            background-color: #009688;
+            color: #fff;
+            padding: 20px 0;
+            text-align: center;
+        }
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color: #00796b;
+        }
+        nav a {
+            color: #fff;
+            padding: 14px 20px;
+            text-decoration: none;
+            transition: background 0.3s;
+        }
+        nav a:hover {
+            background-color: #004d40;
+        }
+        section {
+            padding: 40px 20px;
+        }
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #009688;
+        }
+        /* Gallery Styles */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+        }
+        .gallery img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+        /* Contact Form Styles */
+        form {
+            max-width: 600px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+        }
+        form input, form textarea, form button {
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 4px;
+            border: 1px solid #ccc;
+        }
+        form button {
+            background-color: #009688;
+            color: #fff;
+            border: none;
+            cursor: pointer;
+        }
+        form button:hover {
+            background-color: #00796b;
+        }
+        /* Map Styles */
+        #map {
+            width: 100%;
+            height: 400px;
+        }
+        /* Testimonials Styles */
+        .testimonials {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .testimonial {
+            background-color: #f0f0f0;
+            padding: 20px;
+            border-radius: 8px;
+        }
+        /* Social Media Links */
+        .social {
+            text-align: center;
+            margin-top: 20px;
+        }
+        .social a {
+            margin: 0 10px;
+            color: #009688;
+            font-size: 24px;
+            text-decoration: none;
+        }
+        /* Responsive */
+        @media(max-width: 768px) {
+            nav {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Visit Rwanda</h1>
+        <p>Explore the Land of a Thousand Hills</p>
+    </header>
+    <nav>
+        <a href="#about">About Rwanda</a>
+        <a href="#attractions">Attractions</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#contact">Contact</a>
+        <a href="#map">Map</a>
+    </nav>
+    <section id="about">
+        <h2>Welcome to Rwanda</h2>
+        <p>Discover the stunning landscapes, rich culture, and vibrant wildlife of Rwanda. Known as the "Land of a Thousand Hills," Rwanda offers unforgettable experiences for every traveler.</p>
+    </section>
+    <section id="attractions">
+        <h2>Top Attractions</h2>
+        <ul>
+            <li>Volcanoes National Park - Mountain gorillas</li>
+            <li>Akagera National Park - Wildlife safaris</li>
+            <li>Lake Kivu - Relaxing beaches</li>
+            <li>Kigali Genocide Memorial</li>
+            <li>Nyungwe Forest - Pristine rainforest and chimpanzees</li>
+        </ul>
+    </section>
+    <section id="gallery">
+        <h2>Gallery</h2>
+        <div class="gallery">
+            <img src="gollira.jpg" alt="Gorillas" />
+            <img src="lake kivu.jpg" alt="Lake Kivu" />
+        </div>
+    </section>
+    <section id="testimonials">
+        <h2>What Visitors Say</h2>
+        <div class="testimonials">
+            <div class="testimonial">
+                <p>"An unforgettable adventure! Rwanda's beauty is unmatched." - Jane D.</p>
+            </div>
+            <div class="testimonial">
+                <p>"Gorilla trekking was a once-in-a-lifetime experience." - Mark S.</p>
+            </div>
+        </div>
+    </section>
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <form>
+            <input type="text" placeholder="Your Name" required />
+            <input type="email" placeholder="Your Email" required />
+            <textarea rows="4" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+    <section id="map">
+        <h2>Our Location</h2>
+        <div id="map"></div>
+    </section>
+    <div class="social">
+        <h2>Follow Us</h2>
+        <a href="#" target="_blank" aria-label="Facebook">🌐</a>
+        <a href="#" target="_blank" aria-label="Twitter">🐦</a>
+        <a href="#" target="_blank" aria-label="Instagram">📸</a>
+    </div>
+    <script src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY&callback=initMap" async defer></script>
+  
+</body>
+</html>
